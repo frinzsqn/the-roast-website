@@ -8,114 +8,14 @@
     <meta property="og:title" content="The Roast | Modern Artisan Coffee Lounge">
     <meta property="og:description" content="Step into slow-roasted coffee, amber-lit interiors, and polished seasonal signatures at The Roast.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/roast-lounge-hero.png">
+    <meta property="og:image" content="assets/images/roast-lounge-hero.png">
     <meta name="theme-color" content="#080604">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 92px;
-        }
-
-        body {
-            font-family: 'Inter', sans-serif;
-            background: #080604;
-        }
-
-        .display-font {
-            font-family: 'Cormorant Garamond', serif;
-        }
-
-        .hero-title {
-            font-size: 4.6rem;
-            line-height: .88;
-            letter-spacing: 0;
-        }
-
-        @media (min-width: 768px) {
-            .hero-title {
-                font-size: 7rem;
-            }
-        }
-
-        @media (min-width: 1180px) {
-            .hero-title {
-                font-size: 9rem;
-            }
-        }
-
-        .hero-media {
-            background-image:
-                linear-gradient(90deg, rgba(8, 6, 4, .95) 0%, rgba(8, 6, 4, .78) 39%, rgba(8, 6, 4, .34) 68%, rgba(8, 6, 4, .68) 100%),
-                linear-gradient(180deg, rgba(8, 6, 4, .18), rgba(8, 6, 4, .92)),
-                url('assets/roast-lounge-hero.png');
-            background-size: cover;
-            background-position: center;
-        }
-
-        .glass-card {
-            background: linear-gradient(145deg, rgba(43, 28, 18, .86), rgba(12, 9, 7, .92));
-            border: 1px solid rgba(255, 168, 87, .16);
-            box-shadow: 0 28px 90px rgba(0, 0, 0, .35);
-        }
-
-        .image-frame {
-            border: 1px solid rgba(255, 168, 87, .16);
-            box-shadow: 0 30px 90px rgba(0, 0, 0, .38);
-        }
-
-        .focus-ring:focus-visible {
-            outline: 3px solid rgba(255, 173, 98, .95);
-            outline-offset: 4px;
-        }
-
-        .nav-link {
-            position: relative;
-        }
-
-        .nav-link::after {
-            content: "";
-            position: absolute;
-            left: 0;
-            bottom: -8px;
-            height: 1px;
-            width: 100%;
-            transform: scaleX(0);
-            transform-origin: right;
-            background: #ff9b42;
-            transition: transform 200ms ease;
-        }
-
-        .nav-link:hover::after,
-        .nav-link:focus-visible::after {
-            transform: scaleX(1);
-            transform-origin: left;
-        }
-
-        details summary::-webkit-details-marker {
-            display: none;
-        }
-
-        details[open] .faq-plus {
-            transform: rotate(45deg);
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            html {
-                scroll-behavior: auto;
-            }
-
-            *, *::before, *::after {
-                animation-duration: .01ms !important;
-                animation-iteration-count: 1 !important;
-                scroll-behavior: auto !important;
-                transition-duration: .01ms !important;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/main.css">
+    <script src="assets/js/main.js" defer></script>
 </head>
 <body class="min-h-screen overflow-x-hidden bg-[#080604] text-[#f7eadb] selection:bg-[#e07928] selection:text-black">
     <div class="pointer-events-none fixed inset-0 -z-10">
@@ -247,7 +147,7 @@
         <section class="px-5 py-20 md:px-8 md:py-28" aria-labelledby="seasonal-title">
             <div class="mx-auto grid max-w-7xl overflow-hidden rounded-2xl border border-[#e07928]/[.16] bg-[#120b08] lg:grid-cols-[.92fr_1.08fr]">
                 <div class="relative min-h-[360px]">
-                    <img src="assets/roast-signature-drink.png" alt="Burnt orange mocha and dark chocolate pastry on a warm black marble table" class="absolute inset-0 h-full w-full object-cover">
+                    <img src="assets/images/roast-signature-drink.png" alt="Burnt orange mocha and dark chocolate pastry on a warm black marble table" class="absolute inset-0 h-full w-full object-cover">
                     <div class="absolute inset-0 bg-gradient-to-t from-[#080604]/70 via-transparent to-transparent"></div>
                 </div>
                 <div class="p-8 md:p-12 lg:p-16">
@@ -384,7 +284,7 @@
         <section id="space" class="px-5 py-20 md:px-8 md:py-28">
             <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1.15fr_.85fr] lg:items-center">
                 <div class="image-frame overflow-hidden rounded-2xl bg-[#24150f]">
-                    <img src="assets/roast-bar-gallery.png" alt="Warm artisan coffee bar with black stone counter, walnut shelves, and amber lighting" class="h-[380px] w-full object-cover md:h-[560px]">
+                    <img src="assets/images/roast-bar-gallery.png" alt="Warm artisan coffee bar with black stone counter, walnut shelves, and amber lighting" class="h-[380px] w-full object-cover md:h-[560px]">
                 </div>
 
                 <div class="glass-card rounded-2xl p-8 md:p-12">
@@ -413,16 +313,16 @@
                 </div>
                 <div class="grid gap-5 lg:grid-cols-[1.1fr_.9fr]">
                     <figure class="image-frame overflow-hidden rounded-2xl bg-[#160d09]">
-                        <img src="assets/roast-lounge-hero.png" alt="The Roast lounge with warm amber lighting and a steaming coffee cup" class="h-[360px] w-full object-cover md:h-[520px]">
+                        <img src="assets/images/roast-lounge-hero.png" alt="The Roast lounge with warm amber lighting and a steaming coffee cup" class="h-[360px] w-full object-cover md:h-[520px]">
                         <figcaption class="p-6 text-sm leading-6 text-[#bfa58c]">A lounge built around soft conversation, careful coffee, and dark walnut warmth.</figcaption>
                     </figure>
                     <div class="grid gap-5">
                         <figure class="image-frame overflow-hidden rounded-2xl bg-[#160d09]">
-                            <img src="assets/roast-signature-drink.png" alt="Signature mocha and pastry pairing for The Roast" class="h-64 w-full object-cover">
+                            <img src="assets/images/roast-signature-drink.png" alt="Signature mocha and pastry pairing for The Roast" class="h-64 w-full object-cover">
                             <figcaption class="p-6 text-sm leading-6 text-[#bfa58c]">Seasonal signatures with citrus, cocoa, and toasted pastry notes.</figcaption>
                         </figure>
                         <figure class="image-frame overflow-hidden rounded-2xl bg-[#160d09]">
-                            <img src="assets/roast-bar-gallery.png" alt="Coffee bar tools and roasted beans in a warm premium bar setting" class="h-64 w-full object-cover">
+                            <img src="assets/images/roast-bar-gallery.png" alt="Coffee bar tools and roasted beans in a warm premium bar setting" class="h-64 w-full object-cover">
                             <figcaption class="p-6 text-sm leading-6 text-[#bfa58c]">Every tool has its place, every pour has its pace.</figcaption>
                         </figure>
                     </div>
@@ -572,29 +472,5 @@
         </div>
     </footer>
 
-    <script>
-        const mobileMenuButton = document.getElementById('mobileMenuButton');
-        const mobileMenu = document.getElementById('mobileMenu');
-        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
-
-        function setMobileMenu(open) {
-            mobileMenu.classList.toggle('hidden', !open);
-            mobileMenuButton.setAttribute('aria-expanded', String(open));
-            mobileMenuButton.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
-        }
-
-        mobileMenuButton.addEventListener('click', () => {
-            const isOpen = mobileMenuButton.getAttribute('aria-expanded') === 'true';
-            setMobileMenu(!isOpen);
-        });
-
-        mobileLinks.forEach((link) => {
-            link.addEventListener('click', () => setMobileMenu(false));
-        });
-
-        document.getElementById('roastListForm').addEventListener('submit', (event) => {
-            event.preventDefault();
-        });
-    </script>
 </body>
 </html>

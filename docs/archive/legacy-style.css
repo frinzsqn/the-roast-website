@@ -1,0 +1,183 @@
+/* Basic Reset and Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background-color: #f8f4ec;
+    /* Light, warm background */
+    color: #4a3a33;
+    /* Dark brown text */
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #6f4e37;
+    /* Rich coffee brown */
+    color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: 'Brush Script MT', cursive;
+    /* A nice script font for the shop name */
+    font-size: 2.2em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f0e6d4;
+    /* Light cream on hover */
+}
+
+/* Hero Section */
+.hero {
+    background-color: #d2b48c;
+    /* Lighter, warm tone for the main banner */
+    text-align: center;
+    padding: 80px 20px;
+    color: #3d2a1f;
+}
+
+.hero h2 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+}
+
+.hero p {
+    font-size: 1.3em;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8b4513;
+    /* Medium brown button */
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #a0522d;
+    /* Darker brown on hover */
+}
+
+/* Menu Section */
+.menu-section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.menu-section h2 {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #6f4e37;
+    border-bottom: 2px solid #e0d8c5;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid #a0522d;
+}
+
+.menu-item h3 {
+    color: #6f4e37;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+/* About and Contact Sections */
+.about-section,
+.contact-section {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #fff;
+}
+
+.about-section h2,
+.contact-section h2 {
+    color: #6f4e37;
+    margin-bottom: 20px;
+}
+
+.about-section p,
+.contact-section p {
+    font-size: 1.1em;
+    max-width: 800px;
+    margin: 0 auto 15px auto;
+}
+
+/* Footer */
+footer {
+    background-color: #4a3a33;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        padding-top: 10px;
+    }
+
+    .hero-text {
+        font-size: 1.1em;
+    }
+}

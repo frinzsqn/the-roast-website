@@ -1,0 +1,9 @@
+{
+    "files.exclude": {
+        ".agent": true,
+        ".claude": true,
+        ".git": true,
+        ".kilo": true,
+        ".openclaude-profile.json": true
+    }
+}

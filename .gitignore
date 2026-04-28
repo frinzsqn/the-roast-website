@@ -1,0 +1,12 @@
+# Local assistant/editor state
+.agent/
+.claude/
+.kilo/
+.openclaude-profile.json
+
+# Operating system noise
+Thumbs.db
+.DS_Store
+
+# Temporary output
+.render-check/

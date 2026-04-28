@@ -1,0 +1,102 @@
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 92px;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080604;
+}
+
+.display-font {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.hero-title {
+    font-size: 4.6rem;
+    line-height: .88;
+    letter-spacing: 0;
+}
+
+@media (min-width: 768px) {
+    .hero-title {
+        font-size: 7rem;
+    }
+}
+
+@media (min-width: 1180px) {
+    .hero-title {
+        font-size: 9rem;
+    }
+}
+
+.hero-media {
+    background-image:
+        linear-gradient(90deg, rgba(8, 6, 4, .95) 0%, rgba(8, 6, 4, .78) 39%, rgba(8, 6, 4, .34) 68%, rgba(8, 6, 4, .68) 100%),
+        linear-gradient(180deg, rgba(8, 6, 4, .18), rgba(8, 6, 4, .92)),
+        url('../images/roast-lounge-hero.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.glass-card {
+    background: linear-gradient(145deg, rgba(43, 28, 18, .86), rgba(12, 9, 7, .92));
+    border: 1px solid rgba(255, 168, 87, .16);
+    box-shadow: 0 28px 90px rgba(0, 0, 0, .35);
+}
+
+.image-frame {
+    border: 1px solid rgba(255, 168, 87, .16);
+    box-shadow: 0 30px 90px rgba(0, 0, 0, .38);
+}
+
+.focus-ring:focus-visible {
+    outline: 3px solid rgba(255, 173, 98, .95);
+    outline-offset: 4px;
+}
+
+.nav-link {
+    position: relative;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    height: 1px;
+    width: 100%;
+    transform: scaleX(0);
+    transform-origin: right;
+    background: #ff9b42;
+    transition: transform 200ms ease;
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details[open] .faq-plus {
+    transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
